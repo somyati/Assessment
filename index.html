@@ -1,0 +1,313 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Company - Resume Services</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="header-container">
+            <!-- Logo -->
+            <div class="logo">
+                <svg width="48" height="48" viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <path
+                        d="M24 4C20.5 8 18 13 18 18C18 23 20.5 28 24 32C24 28 26.5 24 30 24C33.5 24 36 26.5 36 30C36 33.5 33.5 36 30 36C26.5 36 24 38.5 24 42C31 42 38 35 38 28C38 21 31 14 24 4Z"
+                        fill="#E31837" />
+                    <ellipse cx="14" cy="34" rx="8" ry="8" fill="#E31837" />
+                </svg>
+                <div class="logo-text">
+                    <div class="company-name">COMPANY</div>
+                    <div class="company-tagline">business tagline</div>
+                </div>
+            </div>
+
+            <!-- Desktop Navigation -->
+            <nav class="desktop-nav">
+                <a href="#" class="nav-link">Home</a>
+                <a href="#" class="nav-link">About Us</a>
+                <a href="#" class="nav-link">Our Services</a>
+                <a href="#" class="nav-link">Pricing</a>
+                <a href="#" class="nav-link">FAQ</a>
+            </nav>
+
+            <!-- Desktop CTA Button -->
+            <button class="cta-btn desktop-cta-btn">Get A Quote</button>
+
+            <!-- Mobile Hamburger -->
+            <button class="hamburger" id="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </header>
+
+    <!-- Mobile Sidebar Menu -->
+    <div class="mobile-sidebar" id="mobileSidebar">
+        <div class="sidebar-header">
+            <div class="logo">
+                <svg width="48" height="48" viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <path
+                        d="M24 4C20.5 8 18 13 18 18C18 23 20.5 28 24 32C24 28 26.5 24 30 24C33.5 24 36 26.5 36 30C36 33.5 33.5 36 30 36C26.5 36 24 38.5 24 42C31 42 38 35 38 28C38 21 31 14 24 4Z"
+                        fill="#E31837" />
+                    <ellipse cx="14" cy="34" rx="8" ry="8" fill="#E31837" />
+                </svg>
+                <div class="logo-text">
+                    <div class="company-name">COMPANY</div>
+                    <div class="company-tagline">business tagline</div>
+                </div>
+            </div>
+            <button class="close-btn" id="closeBtn">
+                <svg width="32" height="32" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M24 8L8 24M8 8L24 24" stroke="#E31837" stroke-width="3" stroke-linecap="round" />
+                </svg>
+            </button>
+        </div>
+
+        <nav class="mobile-nav">
+            <a href="#" class="mobile-nav-link active">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <path
+                        d="M3 9L12 2L21 9V20C21 20.5304 20.7893 21.0391 20.4142 21.4142C20.0391 21.7893 19.5304 22 19 22H5C4.46957 22 3.96086 21.7893 3.58579 21.4142C3.21071 21.0391 3 20.5304 3 20V9Z"
+                        fill="#E31837" />
+                </svg>
+                Home
+            </a>
+            <a href="#" class="mobile-nav-link">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <circle cx="12" cy="12" r="10" fill="#000000" />
+                    <circle cx="12" cy="10" r="3" fill="white" />
+                    <path d="M6.5 18.5C7.5 16 9.5 14.5 12 14.5C14.5 14.5 16.5 16 17.5 18.5" stroke="white"
+                        stroke-width="2" stroke-linecap="round" />
+                </svg>
+                About Us
+            </a>
+            <a href="#" class="mobile-nav-link">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <circle cx="12" cy="8" r="3" fill="#000000" />
+                    <circle cx="6" cy="16" r="2" fill="#000000" />
+                    <circle cx="18" cy="16" r="2" fill="#000000" />
+                    <path d="M12 11L6 14M12 11L18 14" stroke="#000000" stroke-width="2" />
+                </svg>
+                Our Services
+            </a>
+            <a href="#" class="mobile-nav-link">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <rect x="4" y="6" width="16" height="14" rx="2" fill="none" stroke="#000000" stroke-width="2" />
+                    <path d="M8 10H16M8 14H13" stroke="#000000" stroke-width="2" stroke-linecap="round" />
+                </svg>
+                Pricing
+            </a>
+            <a href="#" class="mobile-nav-link">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <circle cx="12" cy="12" r="10" fill="#000000" />
+                    <path d="M12 8V12M12 16H12.01" stroke="white" stroke-width="2" stroke-linecap="round" />
+                </svg>
+                FAQ
+            </a>
+        </nav>
+
+        <button class="cta-btn mobile-cta-btn">CONTACT US</button>
+    </div>
+
+    <!-- Hero Section -->
+    <section class="hero-section">
+        <div class="hero-container">
+            <!-- Left Content -->
+            <div class="hero-left">
+                <h1 class="hero-title">
+                    Your Resume<br>
+                    <span class="text-red">Deserves A Yes</span> Let's Make It Happen
+                </h1>
+
+                <p class="hero-description">
+                    If Your Resume Isn't Getting Responses, It's Time For An Upgrade. Get An ATS-Optimized Resume
+                    Crafted By HR Experts To Help You Land More Interviews. Our Resumes Are Designed To Get Your Foot In
+                    The Door And Place Your Name At The Top Of The Shortlist.
+                </p>
+
+                <div class="hero-buttons">
+                    <button class="btn-outline">RESUME PAKAGES</button>
+                    <button class="btn-filled">CONTACT US</button>
+                </div>
+            </div>
+
+            <!-- Right Content - Image -->
+            <div class="hero-right">
+                <div class="hero-image-wrapper">
+                    <!-- Pink Circle Background -->
+                    <div class="pink-circle">
+                        <div class="lightpink-circle"></div>
+                    </div>
+
+                    <!-- Student Illustration -->
+                    <div class="student-illustration">
+                        <img src="Girl.png" alt="pic" class="Image">
+                        <svg width="300" height="400" viewBox="0 0 300 400" fill="none"
+                            xmlns="http://www.w3.org/2000/svg">
+                            <ellipse cx="150" cy="350" rx="80" ry="15" fill="#D1D5DB" opacity="0.3" />
+                            <rect x="110" y="200" width="80" height="150" rx="8" fill="#FFB5C5" />
+                            <circle cx="150" cy="120" r="50" fill="#FFD1E0" />
+                            <path d="M125 110C125 110 135 100 150 100C165 100 175 110 175 110" stroke="#E31837"
+                                stroke-width="3" fill="none" />
+                            <circle cx="140" cy="115" r="3" fill="#000" />
+                            <circle cx="160" cy="115" r="3" fill="#000" />
+                            <path d="M145 125C145 125 150 128 155 125" stroke="#E31837" stroke-width="2" fill="none" />
+                            <rect x="130" y="180" width="40" height="50" rx="4" fill="#FFF" />
+                            <path d="M90 250L110 280L110 350M190 250L190 350" stroke="#FFB5C5" stroke-width="15"
+                                stroke-linecap="round" />
+                        </svg>
+                    </div>
+
+                    <!-- Rating Badge -->
+                    <div class="rating-badge">
+                        <div class="rating-score">4.9</div>
+                        <div class="rating-info">
+                            <div class="stars">★★★★★</div>
+                            <div class="rating-label">Instructor Rating</div>
+                        </div>
+                    </div>
+
+                    <!-- Stats Badge -->
+                    <div class="stats-badge">
+                        <div class="stats-icon">
+                            <svg width="32" height="32" viewBox="0 0 32 32" fill="none"
+                                xmlns="http://www.w3.org/2000/svg">
+                                <path d="M16 4L18.5 14H28.5L20.5 20L23 30L16 24L9 30L11.5 20L3.5 14H13.5L16 4Z"
+                                    fill="#E31837" />
+                            </svg>
+                        </div>
+                        <div class="stats-info">
+                            <div class="stats-number">260+</div>
+                            <div class="stats-label">Online Resume Created</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Mobile Badge -->
+    <div class="mobile-badge">What You Get</div>
+
+    <!-- Features Section -->
+    <section class="features-section">
+        <div class="features-container">
+            <!-- Section Header -->
+            <div class="section-header">
+                <div class="desktop-badge">What You Get</div>
+                <h2 class="section-title">
+                    You're Not Just <span class="text-red">Another Applicant</span> And Your Resume Shouldn't Look Like
+                    One
+                </h2>
+            </div>
+
+            <!-- Features Grid -->
+            <div class="features-grid">
+                <!-- Feature 1 -->
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <svg width="120" height="120" viewBox="0 0 180 180" fill="none"
+                            xmlns="http://www.w3.org/2000/svg">
+                            <rect x="40" y="30" width="100" height="120" rx="8" fill="#FFE5EE" />
+                            <circle cx="90" cy="65" r="18" fill="#E31837" />
+                            <rect x="55" y="95" width="70" height="8" rx="4" fill="#333333" />
+                            <rect x="55" y="110" width="50" height="6" rx="3" fill="#666666" />
+                            <circle cx="140" cy="130" r="25" fill="#00C896" />
+                            <path d="M130 130L137 137L150 122" stroke="white" stroke-width="4" stroke-linecap="round"
+                                stroke-linejoin="round" />
+                        </svg>
+                    </div>
+                    <h3 class="feature-title">A Resume Format That Gets You Interviews</h3>
+                    <p class="feature-description">Get a professionally written, keyword-optimized resume that lands in
+                        recruiter inboxes.</p>
+                </div>
+
+                <!-- Feature 2 -->
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <svg width="120" height="120" viewBox="0 0 180 180" fill="none"
+                            xmlns="http://www.w3.org/2000/svg">
+                            <path d="M50 60L90 90L130 60" stroke="#E31837" stroke-width="4" fill="none" />
+                            <rect x="40" y="50" width="100" height="80" rx="4" fill="none" stroke="#333333"
+                                stroke-width="3" />
+                            <path d="M50 60L90 90L130 60V50H50V60Z" fill="#FFE5EE" />
+                            <circle cx="140" cy="45" r="8" fill="#E31837" />
+                        </svg>
+                    </div>
+                    <h3 class="feature-title">A Cover Letter Style That Stands Out Strong</h3>
+                    <p class="feature-description">Stand out with a cover letter that speaks directly to the role and
+                        reflects your strengths.</p>
+                </div>
+
+                <!-- Feature 3 -->
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <svg width="120" height="120" viewBox="0 0 180 180" fill="none"
+                            xmlns="http://www.w3.org/2000/svg">
+                            <rect x="40" y="40" width="100" height="100" rx="8" fill="#E31837" />
+                            <circle cx="70" cy="70" r="15" fill="white" />
+                            <rect x="55" y="95" width="70" height="8" rx="4" fill="white" />
+                            <rect x="55" y="110" width="50" height="6" rx="3" fill="white" />
+                            <circle cx="130" cy="100" r="20" fill="#00C896" />
+                            <path d="M125 100L128 103L135 95" stroke="white" stroke-width="3" stroke-linecap="round"
+                                stroke-linejoin="round" />
+                        </svg>
+                    </div>
+                    <h3 class="feature-title">A LinkedIn Profile That Works For You</h3>
+                    <p class="feature-description">Attract the right eyes, start conversations, and show up in recruiter
+                        searches.</p>
+                </div>
+
+                <!-- Feature 4 -->
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <svg width="120" height="120" viewBox="0 0 180 180" fill="none"
+                            xmlns="http://www.w3.org/2000/svg">
+                            <rect x="50" y="50" width="80" height="80" rx="8" fill="#FFE5EE" />
+                            <circle cx="75" cy="75" r="15" fill="#E31837" />
+                            <circle cx="105" cy="75" r="15" fill="#FF6B9D" />
+                            <rect x="60" y="100" width="60" height="20" rx="4" fill="#333333" />
+                            <rect x="70" y="108" width="15" height="4" fill="white" />
+                            <rect x="95" y="108" width="15" height="4" fill="white" />
+                        </svg>
+                    </div>
+                    <h3 class="feature-title">An Interview Strategy That Builds Confidence</h3>
+                    <p class="feature-description">Interview preperation with real HR professionals so you speak clearly
+                        confidently.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+    <script>
+        // Mobile Menu Toggle
+        const hamburger = document.getElementById('hamburger');
+        const mobileSidebar = document.getElementById('mobileSidebar');
+        const closeBtn = document.getElementById('closeBtn');
+        const mobileNavLinks = document.querySelectorAll('.mobile-nav-link');
+
+        hamburger.addEventListener('click', function () {
+            mobileSidebar.classList.add('active');
+            document.body.style.overflow = 'hidden';
+        });
+
+        closeBtn.addEventListener('click', function () {
+            mobileSidebar.classList.remove('active');
+            document.body.style.overflow = '';
+        });
+
+        mobileNavLinks.forEach(function (link) {
+            link.addEventListener('click', function () {
+                mobileSidebar.classList.remove('active');
+                document.body.style.overflow = '';
+            });
+        });
+    </script>
+</body>
+
+</html>
